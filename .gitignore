@@ -1,0 +1,8 @@
+chatbot.html.bak
+chatbot.inline.tmp.js
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+node_modules/
+.playwright-mcp/
